@@ -1,9 +1,5 @@
-# Uso: make bin/testTableEntry   (y después ./bin/testTableEntry)
-# "make" a secas compila todos los tests: necesita tener ya todos los .cpp.
 
 P1 = ../PRA_2627_P1
-
-.PHONY: all clean
 
 all: bin/testTableEntry bin/testHashTable bin/testBSTree bin/testBSTreeDict
 
