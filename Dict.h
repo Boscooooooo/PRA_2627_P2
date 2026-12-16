@@ -3,7 +3,6 @@
 
 #include <string>
 
-// Interfaz: solo declara. No hay nada más que implementar aquí.
 template <typename V>
 class Dict {
     public:
@@ -11,7 +10,7 @@ class Dict {
         virtual V search(std::string key) = 0;
         virtual V remove(std::string key) = 0;
         virtual int entries() = 0;
-        virtual ~Dict() = default;  // no sale en la tabla del enunciado, pero conviene (como en List)
+        virtual ~Dict() = default;
 };
 
 #endif
