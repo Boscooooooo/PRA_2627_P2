@@ -43,7 +43,7 @@ class HashTable : public Dict<V> {
         void insert(std::string key, V value) override {
 		int c = h(key);
 		if (table[c].search(TableEntry<V>(key)) != -1) {
-			throw std::runtime_error("Key '" + key + "' no esta");
+			throw std::runtime_error("Key '" + key + "' insertado");
 		}
 		table[c].prepend(TableEntry<V>(key, value));
 		n++;
@@ -62,7 +62,7 @@ class HashTable : public Dict<V> {
         	int c = h(key);
 		int pos = table[c].search(TableEntry<V>(key));
 		if (pos == -1) {
-			throw std::runtime_error("Key '" + key + "' ya exsiste");
+			throw std::runtime_error("Key '" + key + "' no esta");
 		}
 		n--;
 		return table[c].remove(pos).value;		
